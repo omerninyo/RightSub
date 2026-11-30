@@ -1,28 +1,29 @@
 # 📊 RightSub — Historical Traffic & Analytics Report
 
-> **Last Updated**: `2026-11-29 04:04:28 UTC`  
+> **Last Updated**: `2026-11-30 04:38:41 UTC`  
 > *This report archives continuous visitor and clone statistics, overcoming GitHub's standard 14-day limit.*
 
 ## 📈 Lifetime Cumulative Totals
 
 | Metric | Total Count | Total Uniques |
 | :--- | :---: | :---: |
-| **Page Views** | **208** | **84** |
-| **Git Clones** | **1,436** | **774** |
+| **Page Views** | **210** | **86** |
+| **Git Clones** | **1,450** | **783** |
 
 ## 🌐 Top Referring Sites & Networks
 
 | Referring Source | Total Views | Unique Visitors | Last Active |
 | :--- | :---: | :---: | :---: |
-| `github.com` | 10 | 6 | 2026-11-29 |
+| `github.com` | 10 | 6 | 2026-11-30 |
 | `org.telegram.plus` | 5 | 2 | 2026-10-05 |
 | `perplexity.ai` | 1 | 1 | 2026-11-23 |
-| `rightsub.ninyo.co` | 1 | 1 | 2026-11-29 |
+| `rightsub.ninyo.co` | 1 | 1 | 2026-11-30 |
 
 ## 📅 Daily Activity Breakdown
 
 | Date | Page Views | Unique Visitors | Git Clones | Unique Cloners |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-11-28 | 2 | 2 | 14 | 9 |
 | 2026-11-27 | 0 | 0 | 4 | 2 |
 | 2026-11-26 | 2 | 2 | 15 | 11 |
 | 2026-11-25 | 1 | 1 | 11 | 9 |
