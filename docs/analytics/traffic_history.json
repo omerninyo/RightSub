@@ -331,6 +331,10 @@
     "2026-12-01": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-02": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -665,6 +669,10 @@
     "2026-12-01": {
       "count": 7,
       "uniques": 6
+    },
+    "2026-12-02": {
+      "count": 24,
+      "uniques": 15
     }
   },
   "referrers": {
@@ -676,7 +684,7 @@
     "github.com": {
       "count": 10,
       "uniques": 6,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     "perplexity.ai": {
       "count": 1,
@@ -686,8 +694,8 @@
     "rightsub.ninyo.co": {
       "count": 1,
       "uniques": 1,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     }
   },
-  "last_updated": "2026-12-02 18:41:36 UTC"
+  "last_updated": "2026-12-03 22:25:02 UTC"
 }
